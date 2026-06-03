@@ -1,0 +1,26 @@
+{
+  "shortest_path": {
+    "supplier": "S1",
+    "goal": "P",
+    "path": [
+      "S1",
+      "H1",
+      "P"
+    ],
+    "score": 3.0
+  },
+  "best_alternate_sourcing": {
+    "supplier": "S1",
+    "path": [
+      "S1",
+      "H1",
+      "P"
+    ],
+    "score": 3.0,
+    "weights": {
+      "lead_time": 1.0,
+      "cost": 0.0,
+      "risk": 0.0
+    }
+  }
+}
